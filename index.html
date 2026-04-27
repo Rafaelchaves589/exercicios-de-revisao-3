@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Rafa exercicio</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+        .destaque { color: #2ecc71; font-weight: bold; }
+        #resultado { padding: 10px; border: 2px dashed #3498db; display: inline-block; }
+    </style>
+</head>
+<body>
+
+    <h1 id="titulo">Bem-vindo ao Exercício do rafa</h1>
+    <p>TEste rafa teste.</p>
+    <div id="resultado">rafa rafa</div>
+    <br><br>
+    <input type="text" placeholder="RAfael clicar">
+    <button onclick="alterarTexto()">RAfaellllllllllllllll</button>
+
+    <script>
+        function alterarTexto() {
+           
+            let novoTexto = prompt("rafarfafafafaf");
+            
+            if (novoTexto !== null && novoTexto !== "") {
+                document.getElementById("resultado").innerText = novoTexto;
+                document.getElementById("resultado").classList.add("destaque");
+            }
+        }
+    </script>
+</body>
+</html>
